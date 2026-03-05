@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "title": "Login Issues - Can't Access Account",
+    "description": "Customer is unable to login to their account even after resetting the password multiple times.",
+    "customer": "John Smith",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2024-01-15"
+  },
+  {
+    "id": 2,
+    "title": "Two-Factor Authentication Issue",
+    "description": "Customer is experiencing issues with two-factor authentication while logging in.",
+    "customer": "Sarah Johnson",
+    "priority": "High",
+    "status": "Closed",
+    "createdAt": "2024-01-14"
+  },
+  {
+    "id": 3,
+    "title": "Data Export Not Working",
+    "description": "Export function keeps timing out when trying to download reports.",
+    "customer": "Robert Taylor",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2024-01-13"
+  },
+  {
+    "id": 4,
+    "title": "API Integration Failure",
+    "description": "Getting 401 errors after the latest API update.",
+    "customer": "Thomas Wright",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2024-01-13"
+  },
+  {
+    "id": 5,
+    "title": "Mobile Responsiveness Issue",
+    "description": "Layout breaks on smaller mobile devices.",
+    "customer": "James Wilson",
+    "priority": "Medium",
+    "status": "In-Progress",
+    "createdAt": "2024-01-12"
+  },
+  {
+    "id": 6,
+    "title": "Password Reset Loop",
+    "description": "Customer gets stuck in a password reset loop.",
+    "customer": "Patricia Martinez",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "2024-01-12"
+  },
+  {
+    "id": 7,
+    "title": "Search Function Broken",
+    "description": "Search returns no results even when valid data exists.",
+    "customer": "Kevin Anderson",
+    "priority": "Medium",
+    "status": "Closed",
+    "createdAt": "2024-01-11"
+  },
+  {
+    "id": 8,
+    "title": "File Upload Size Limit",
+    "description": "Cannot upload files larger than 5MB.",
+    "customer": "Nancy Thompson",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "2024-01-11"
+  },
+  {
+    "id": 9,
+    "title": "Dashboard Loading Slow",
+    "description": "Dashboard takes more than 30 seconds to load.",
+    "customer": "Charles Davis",
+    "priority": "High",
+    "status": "In-Progress",
+    "createdAt": "2024-01-11"
+  }
+]
